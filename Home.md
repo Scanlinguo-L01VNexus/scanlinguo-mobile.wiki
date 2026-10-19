@@ -1,408 +1,278 @@
-# SCANLINGUO – ỨNG DỤNG HỌC TỪ VỰNG TIẾNG ANH THÔNG QUA NHẬN DIỆN VẬT THỂ THỰC TẾ
 
-## 1. Tổng quan dự án (Project Overview)
+# MOBILE PRODUCT RATIONALE – LÝ DO LỰA CHỌN NỀN TẢNG DI ĐỘNG
 
-**Tên dự án:** Scanlinguo
+## 1. Giới thiệu (Introduction)
 
-**Tên tiếng Việt:** Scanlinguo – Ứng dụng học từ vựng tiếng Anh thông qua nhận diện vật thể thực tế
+Scanlinguo là ứng dụng học từ vựng tiếng Anh thông qua công nghệ nhận diện vật thể trong môi trường thực tế. Ứng dụng hướng đến đối tượng sinh viên và người trẻ có nhu cầu mở rộng vốn từ vựng tiếng Anh bằng cách tìm hiểu tên gọi của những đồ vật quen thuộc trong cuộc sống.
 
-**Lĩnh vực:** Công nghệ giáo dục (Educational Technology – EdTech)
+Để lựa chọn nền tảng phát triển phù hợp, nhóm cần xem xét đặc điểm của nhiệm vụ học tập, bối cảnh sử dụng, khả năng của thiết bị di động và các hạn chế liên quan.
 
-**Nền tảng phát triển:** Ứng dụng di động (Mobile Application)
+Nhóm đề xuất phát triển Scanlinguo dưới dạng ứng dụng di động vì hoạt động chính của sản phẩm gắn với việc quan sát, nhận diện và tìm hiểu những vật thể xuất hiện trực tiếp trong môi trường xung quanh người học.
 
-**Đối tượng hướng đến:** Sinh viên và người trẻ có nhu cầu học và mở rộng vốn từ vựng tiếng Anh.
-
-### 1.1. Giới thiệu chung
-
-Trong quá trình học tiếng Anh, từ vựng đóng vai trò quan trọng trong việc phát triển các kỹ năng nghe, nói, đọc và viết. Việc sở hữu vốn từ vựng phù hợp giúp người học hiểu thông tin, diễn đạt ý tưởng và giao tiếp trong những tình huống thường ngày.
-
-Tuy nhiên, việc học từ vựng không chỉ dừng lại ở khả năng ghi nhớ nghĩa của một từ mà còn liên quan đến khả năng nhận biết và sử dụng từ đó trong các ngữ cảnh thực tế.
-
-Đối với sinh viên và người trẻ đang học tiếng Anh, nhóm nhận thấy một vấn đề đáng nghiên cứu: người học có thể biết tên gọi của nhiều đồ vật bằng tiếng Việt nhưng chưa biết hoặc không nhớ được tên tiếng Anh tương ứng khi bắt gặp chúng trong cuộc sống hằng ngày.
-
-Chẳng hạn, khi nhìn thấy một chiếc bình nước, ổ cắm điện, bàn phím hay các vật dụng trong phòng học, người học có thể muốn biết tên tiếng Anh của chúng nhưng phải thực hiện thêm thao tác tra cứu. Trong một số trường hợp, người học có thể bỏ qua nhu cầu tìm hiểu vì không thuận tiện để tra cứu ngay lúc đó.
-
-Từ vấn đề trên, nhóm đề xuất phát triển **Scanlinguo**, một ứng dụng di động hỗ trợ học từ vựng tiếng Anh thông qua công nghệ nhận diện vật thể thực tế bằng camera điện thoại.
-
-Ý tưởng cốt lõi của Scanlinguo là tận dụng những đồ vật quen thuộc trong môi trường xung quanh làm đối tượng học tập, từ đó kết nối từ vựng tiếng Anh với những tình huống mà người học trực tiếp trải nghiệm.
-
-Ở giai đoạn hiện tại, đây là hướng giải pháp được nhóm đề xuất và cần tiếp tục kiểm chứng thông qua nghiên cứu người dùng, phân tích các phương pháp học hiện có và đánh giá tính khả thi về mặt kỹ thuật.
+Tuy nhiên, nhóm không mặc định rằng mọi tính năng đều phải được triển khai trên mobile. Việc lựa chọn nền tảng sẽ được đánh giá dựa trên giá trị thực tế đối với người dùng.
 
 ---
 
-## 2. Vấn đề cần giải quyết (Problem Statement)
+## 2. Nhiệm vụ chính của người dùng (User Tasks)
 
-### 2.1. Mô tả vấn đề
+Nhiệm vụ chính mà Scanlinguo hướng đến là giúp người dùng tìm hiểu tên tiếng Anh của những vật thể đang xuất hiện trong môi trường thực tế.
 
-**Vấn đề chính mà dự án hướng đến:**
+Quy trình sử dụng dự kiến bao gồm:
 
-Sinh viên và người trẻ học tiếng Anh thường gặp khó khăn trong việc ghi nhớ từ vựng, đặc biệt khi bắt gặp các đồ vật trong đời sống nhưng không biết tên tiếng Anh của chúng.
+1. Người dùng bắt gặp một đồ vật nhưng không biết hoặc không nhớ tên tiếng Anh của nó.
+2. Người dùng mở ứng dụng Scanlinguo trên điện thoại.
+3. Người dùng hướng camera về phía vật thể hoặc chụp ảnh.
+4. Hệ thống xử lý hình ảnh và đưa ra kết quả nhận diện.
+5. Ứng dụng hiển thị tên tiếng Anh và nghĩa tiếng Việt của vật thể.
+6. Người dùng xem thông tin và học từ vựng tương ứng.
 
-Nhóm tập trung nghiên cứu khoảng cách giữa việc học từ vựng trong môi trường học tập và khả năng nhận biết từ vựng khi tiếp xúc với những vật thể trong môi trường thực tế.
+Quy trình này tập trung vào nhu cầu học từ vựng ngay tại thời điểm người dùng tiếp xúc với đồ vật.
 
-Các phương pháp học từ vựng phổ biến có thể bao gồm ghi chép vào sổ tay, học qua danh sách từ, sử dụng flashcard, tra cứu từ điển hoặc tham gia các bài học trực tuyến.
-
-Những phương pháp này đều có giá trị nhất định. Tuy nhiên, nhóm đặt ra giả thuyết rằng một số người học có thể gặp khó khăn khi muốn chuyển từ việc ghi nhớ từ vựng sang nhận biết tên gọi tiếng Anh của những vật thể đang xuất hiện trước mắt.
-
-Ví dụ, một sinh viên có thể đã từng học từ "keyboard" nhưng không nhớ ngay từ này khi nhìn thấy bàn phím máy tính. Tương tự, khi bắt gặp một vật dụng chưa biết tên tiếng Anh, sinh viên cần xác định tên gọi của vật dụng bằng tiếng Việt trước khi có thể tra cứu bằng những phương pháp thông thường.
-
-Nhóm muốn tìm hiểu liệu những tình huống này có xảy ra đủ thường xuyên và gây ra bất tiện đáng kể đối với người học hay không.
-
-### 2.2. Các khía cạnh cụ thể của vấn đề
-
-Nhóm dự kiến tập trung tìm hiểu bốn khía cạnh sau:
-
-**Thứ nhất: Khó liên kết từ vựng với vật thể thực tế.**
-
-Người học có thể ghi nhớ từ vựng trong danh sách hoặc bài học nhưng chưa hình thành được sự liên kết rõ ràng giữa từ tiếng Anh và đồ vật tương ứng trong cuộc sống.
-
-Điều này đặt ra câu hỏi liệu việc học trực tiếp thông qua vật thể thực tế có thể giúp người học dễ nhận biết và ghi nhớ từ hơn hay không.
-
-**Thứ hai: Bất tiện khi tra cứu tên tiếng Anh của đồ vật.**
-
-Khi bắt gặp một vật thể không biết tên tiếng Anh, người học có thể phải mô tả vật thể, tìm tên tiếng Việt hoặc sử dụng công cụ tìm kiếm trước khi nhận được kết quả mong muốn.
-
-Nhóm cần xác định những thao tác này có thực sự gây bất tiện và liệu người học có nhu cầu sử dụng một quy trình tra cứu trực tiếp bằng camera hay không.
-
-**Thứ ba: Chưa tận dụng hết các tình huống học tập trong đời sống.**
-
-Trong một ngày, người học tiếp xúc với nhiều đồ vật tại nhà, trường học hoặc những địa điểm sinh hoạt khác.
-
-Nhóm đặt ra giả thuyết rằng những tình huống này có thể trở thành cơ hội học từ vựng nếu người dùng có công cụ phù hợp và đủ thuận tiện để sử dụng.
-
-**Thứ tư: Khó duy trì việc ghi nhớ từ mới sau khi tra cứu.**
-
-Việc biết nghĩa của một từ tại thời điểm tra cứu không nhất thiết đồng nghĩa với khả năng ghi nhớ từ đó trong thời gian dài.
-
-Nhóm muốn nghiên cứu xem người học có nhu cầu lưu lại và ôn tập những từ vựng được tìm thấy trong môi trường thực tế hay không.
-
-Đây là một nhu cầu tiềm năng cần kiểm chứng, chưa phải tính năng bắt buộc của MVP.
-
-### 2.3. Phạm vi vấn đề
-
-Dự án không đặt mục tiêu giải quyết toàn bộ những khó khăn trong quá trình học tiếng Anh.
-
-Thay vào đó, nhóm tập trung vào một vấn đề cụ thể:
-
-**Làm thế nào để sinh viên và người trẻ có thể nhận biết, tra cứu và học tên tiếng Anh của những đồ vật quen thuộc trong môi trường xung quanh một cách trực quan và thuận tiện?**
-
-Việc giới hạn phạm vi giúp nhóm xác định rõ người dùng mục tiêu, xây dựng câu hỏi nghiên cứu phù hợp và đề xuất một sản phẩm có khả năng phát triển trong thời gian của môn học.
+Nếu nghiên cứu xác nhận nhu cầu này, nền tảng di động có thể giúp giảm khoảng cách giữa thời điểm phát sinh nhu cầu và thời điểm người dùng thực hiện việc tra cứu.
 
 ---
 
-## 3. Người dùng mục tiêu (Target Users)
+## 3. Bối cảnh sử dụng ứng dụng (Usage Context)
 
-### 3.1. Nhóm người dùng chính (Primary Target Users)
+### 3.1. Sử dụng trong môi trường học tập
 
-Nhóm người dùng chính được đề xuất là **sinh viên đại học đang học tiếng Anh ở trình độ cơ bản hoặc đang muốn mở rộng vốn từ vựng giao tiếp hằng ngày**.
+Sinh viên thường xuyên tiếp xúc với những vật thể trong lớp học, thư viện và khuôn viên trường như bàn ghế, bảng viết, máy chiếu, dụng cụ học tập và thiết bị điện tử.
 
-Đặc điểm dự kiến:
+Trong những tình huống muốn biết tên tiếng Anh của đồ vật, người học có thể sử dụng điện thoại để tra cứu ngay mà không cần chuyển sang máy tính.
 
-- Là sinh viên đang theo học tại các trường đại học hoặc cao đẳng.
-- Có nhu cầu học và cải thiện vốn từ vựng tiếng Anh.
-- Sử dụng điện thoại thông minh trong sinh hoạt và học tập.
-- Thường xuyên tiếp xúc với những đồ vật trong lớp học, ký túc xá, phòng trọ hoặc gia đình.
-- Có thể muốn tra cứu tên tiếng Anh của đồ vật khi bắt gặp chúng.
-- Quan tâm đến những phương pháp học từ vựng trực quan và thuận tiện.
+Scanlinguo được đề xuất để hỗ trợ quá trình tìm hiểu từ vựng trong bối cảnh này.
 
-Nhóm sinh viên được ưu tiên trong giai đoạn nghiên cứu ban đầu vì có thể tiếp cận để thực hiện phỏng vấn, quan sát hành vi học tập và đánh giá nhu cầu sử dụng sản phẩm.
+### 3.2. Sử dụng trong sinh hoạt hằng ngày
 
-Tuy nhiên, những đặc điểm về nhu cầu, sở thích và hành vi học từ vựng cần được xác minh thông qua nghiên cứu thực tế.
+Ngoài trường học, người dùng có thể bắt gặp những đồ vật quen thuộc tại nhà, phòng trọ, ký túc xá hoặc các địa điểm sinh hoạt khác.
 
-### 3.2. Nhóm người dùng thứ cấp (Secondary Target Users)
+Ví dụ, một sinh viên nhìn thấy chiếc đèn bàn và muốn biết từ tiếng Anh tương ứng là "desk lamp".
 
-Bên cạnh sinh viên, Scanlinguo có thể hướng đến những người trẻ có nhu cầu học tiếng Anh để phục vụ học tập, công việc hoặc giao tiếp.
+Với ứng dụng mobile, người dùng có thể hướng camera vào vật thể để nhận kết quả mà không cần biết trước tên gọi của đồ vật.
 
-Nhóm này có thể bao gồm:
+Đây là tình huống sử dụng giả định, cần được kiểm chứng thông qua phỏng vấn và nghiên cứu hành vi người dùng.
 
-- Người mới bắt đầu học tiếng Anh.
-- Người đang tự học từ vựng giao tiếp cơ bản.
-- Người muốn tìm hiểu tên tiếng Anh của những đồ vật thường gặp.
-- Người quan tâm đến các phương pháp học tiếng Anh thông qua hình ảnh và tình huống thực tế.
+### 3.3. Sử dụng trong những khoảng thời gian ngắn
 
-Tuy nhiên, phạm vi người dùng thứ cấp tương đối rộng. Vì vậy, nhóm dự kiến tập trung kiểm chứng nhu cầu của sinh viên trước khi quyết định có mở rộng đối tượng hay không.
+Việc học từ vựng thông qua những đồ vật thực tế có thể được thực hiện trong các phiên tương tác ngắn.
 
-### 3.3. Nhu cầu người dùng dự kiến (Potential User Needs)
+Thay vì phải bắt đầu một buổi học có cấu trúc dài, người dùng có thể mở ứng dụng khi phát sinh nhu cầu tìm hiểu một từ cụ thể.
 
-Nhóm xác định một số nhu cầu cần được nghiên cứu:
-
-1. Biết tên tiếng Anh của đồ vật khi bắt gặp chúng trong đời sống.
-2. Tra cứu từ vựng mà không cần biết trước tên gọi của vật thể.
-3. Hiểu được nghĩa tiếng Việt tương ứng với từ tiếng Anh.
-4. Học từ vựng thông qua hình ảnh và vật thể quen thuộc.
-5. Có thể ghi nhớ hoặc ôn tập lại những từ đã tìm hiểu.
-
-Những nhu cầu trên là giả thuyết ban đầu, chưa được xem là kết luận về người dùng.
+Nhóm sẽ nghiên cứu liệu cách học này có phù hợp với hành vi và nhu cầu thực tế của sinh viên và người trẻ hay không.
 
 ---
 
-## 4. Bối cảnh xảy ra vấn đề (Usage Context)
+## 4. Những lợi thế của nền tảng di động (Mobile Capabilities)
 
-### 4.1. Môi trường học tập
+### 4.1. Tính di động (Mobility)
 
-Trong phòng học, thư viện hoặc khuôn viên trường, sinh viên có thể bắt gặp nhiều vật dụng như bàn ghế, máy chiếu, bảng viết, thiết bị điện tử và dụng cụ học tập.
+Điện thoại thông minh là thiết bị có thể mang theo khi di chuyển giữa các địa điểm khác nhau.
 
-Khi muốn tìm hiểu tên tiếng Anh của một vật thể cụ thể, sinh viên có thể cần sử dụng từ điển, công cụ dịch thuật hoặc tìm kiếm thông tin trên Internet.
+Đối với Scanlinguo, tính di động có ý nghĩa vì các vật thể cần nhận diện có thể xuất hiện ở nhiều môi trường như phòng học, phòng trọ, gia đình hoặc khu vực sinh hoạt.
 
-Scanlinguo được đề xuất để hỗ trợ việc tìm hiểu từ vựng ngay trong những tình huống như vậy.
+Người dùng không cần phải ngồi tại một vị trí cố định để sử dụng ứng dụng.
 
-### 4.2. Môi trường sinh hoạt cá nhân
+Điều này phù hợp với định hướng học từ vựng thông qua các vật thể trong đời sống thực tế.
 
-Tại nhà, phòng trọ hoặc ký túc xá, người học tiếp xúc với nhiều vật dụng quen thuộc như bình nước, đèn bàn, tủ quần áo, đồ dùng nhà bếp và thiết bị gia dụng.
+### 4.2. Khả năng sử dụng camera (Camera Integration)
 
-Đây là một bối cảnh tiềm năng cho việc học các từ vựng liên quan trực tiếp đến đời sống.
+Camera là một trong những thành phần quan trọng nhất đối với hướng giải pháp Scanlinguo.
 
-Ví dụ minh họa:
+Ứng dụng dự kiến sử dụng hình ảnh từ camera điện thoại để làm dữ liệu đầu vào cho chức năng nhận diện vật thể.
 
-Một sinh viên đang ở phòng trọ nhìn thấy một chiếc đèn bàn và muốn biết tên tiếng Anh của vật thể này.
+Việc sử dụng camera mang lại những lợi ích tiềm năng:
 
-Thay vì phải tự mô tả hoặc tìm kiếm tên gọi, sinh viên có thể mở Scanlinguo, sử dụng camera để nhận diện vật thể và xem kết quả từ vựng tương ứng.
+- Người dùng không cần biết trước tên gọi của vật thể để nhập từ khóa.
+- Hình ảnh vật thể được thu thập trực tiếp tại thời điểm sử dụng.
+- Quá trình tra cứu có thể gắn liền với vật thể thực tế.
+- Người dùng có thể tương tác với đồ vật đang quan sát thay vì chỉ học bằng danh sách từ có sẵn.
 
-Đây là tình huống sử dụng giả định được xây dựng để định hướng nghiên cứu, không phải hành vi đã được quan sát từ người dùng thực tế.
+Tuy nhiên, camera không phải khả năng độc quyền của ứng dụng mobile vì một số website cũng có thể truy cập camera với sự cho phép của người dùng.
 
-### 4.3. Những tình huống học tập ngắn
+Lợi thế của ứng dụng mobile nằm ở khả năng kết hợp camera với tính di động và quy trình tương tác phù hợp với thiết bị cá nhân.
 
-Người học không phải lúc nào cũng có thời gian dành cho một buổi học từ vựng dài.
+### 4.3. Tương tác nhanh và thuận tiện (Short and Frequent Interactions)
 
-Nhóm muốn tìm hiểu liệu người dùng có nhu cầu học từng từ hoặc một số ít từ ngay khi bắt gặp vật thể trong sinh hoạt hằng ngày hay không.
+Scanlinguo hướng đến việc hỗ trợ những tương tác ngắn, tập trung vào một nhiệm vụ chính: nhận diện vật thể và hiển thị từ vựng.
 
-Nếu nhu cầu này được xác nhận, ứng dụng sẽ ưu tiên một quy trình tương tác ngắn, đơn giản, tập trung vào việc nhận diện và hiển thị từ vựng.
+Một quy trình được thiết kế phù hợp có thể giúp người dùng:
 
-### 4.4. Các điều kiện ảnh hưởng đến việc sử dụng
+1. Mở ứng dụng.
+2. Chụp vật thể.
+3. Xem từ vựng.
+4. Kết thúc hoặc tiếp tục nhận diện vật thể khác.
 
-Vì sản phẩm sử dụng camera và công nghệ nhận diện vật thể, một số yếu tố có thể ảnh hưởng đến trải nghiệm:
+Việc giảm số bước không cần thiết có thể giúp sản phẩm phù hợp với những tình huống tra cứu nhanh.
 
-- Điều kiện ánh sáng tại nơi sử dụng.
-- Khả năng nhận diện vật thể của công nghệ được lựa chọn.
-- Chất lượng camera điện thoại.
-- Kết nối Internet nếu hệ thống nhận diện cần xử lý trực tuyến.
-- Quyền truy cập camera và quyền riêng tư của người dùng.
-- Mức độ thuận tiện khi mở điện thoại để nhận diện vật thể trong từng bối cảnh.
+Tuy nhiên, mức độ thuận tiện cần được đánh giá thông qua quan sát người dùng và thử nghiệm sản phẩm.
 
-Những yếu tố này sẽ được xem xét trong quá trình đánh giá tính khả thi và xác định phạm vi MVP.
+### 4.4. Thiết bị cá nhân (Personal Device Usage)
 
----
+Điện thoại thông minh thường được sử dụng như một thiết bị cá nhân.
 
-## 5. Cách người dùng hiện đang giải quyết vấn đề (Current User Behavior and Alternatives)
+Điều này tạo điều kiện để người dùng truy cập ứng dụng trong những tình huống sinh hoạt khác nhau mà không cần sử dụng thiết bị chung.
 
-Trước khi phát triển Scanlinguo, nhóm cần tìm hiểu những phương pháp mà người dùng đang sử dụng để học và tra cứu từ vựng.
+Ngoài ra, nếu nhu cầu lưu và ôn tập từ vựng được xác nhận, thiết bị cá nhân cũng có thể hỗ trợ duy trì danh sách từ đã học.
 
-Một số giải pháp liên quan cần nghiên cứu bao gồm:
-
-### 5.1. Google Translate
-
-Google Translate hỗ trợ dịch từ, câu và cung cấp những phương thức dịch liên quan đến hình ảnh.
-
-Người học có thể sử dụng công cụ này để tìm nghĩa của từ hoặc hỗ trợ xác định thông tin bằng tiếng Anh.
-
-Nhóm cần tìm hiểu người dùng có thường xuyên sử dụng Google Translate để tìm tên tiếng Anh của đồ vật hay không và những tình huống nào khiến việc tra cứu trở nên bất tiện.
-
-### 5.2. Google Lens
-
-Google Lens hỗ trợ tìm kiếm thông tin dựa trên hình ảnh và nhận diện những đối tượng trong môi trường thực tế.
-
-Đây là một giải pháp liên quan trực tiếp đến ý tưởng nhận diện vật thể của Scanlinguo.
-
-Nhóm cần đánh giá liệu Google Lens đã đáp ứng tốt nhu cầu tra cứu tên đồ vật hay chưa, đồng thời tìm hiểu người dùng có cần thêm một quy trình học từ vựng chuyên biệt sau khi nhận diện hay không.
-
-### 5.3. Duolingo
-
-Duolingo là một nền tảng học ngoại ngữ thông qua các bài học và hoạt động tương tác.
-
-Nhóm cần tìm hiểu điểm mạnh của phương pháp học có cấu trúc và khả năng tạo động lực học tập của ứng dụng, đồng thời đánh giá mức độ phù hợp của nó đối với nhu cầu tra cứu từ vựng ngay khi người học bắt gặp đồ vật thực tế.
-
-### 5.4. Quizlet
-
-Quizlet hỗ trợ học tập thông qua thẻ ghi nhớ và các hình thức ôn tập.
-
-Nhóm cần tìm hiểu cách người học sử dụng flashcard để ghi nhớ từ vựng, những lợi ích mà phương pháp này mang lại và những thao tác cần thực hiện để tạo hoặc lựa chọn nội dung học.
-
-### 5.5. Phương pháp ghi chép và từ điển truyền thống
-
-Một phương pháp khác là ghi từ vựng vào sổ tay, tạo danh sách từ hoặc tra cứu bằng từ điển.
-
-Đây là những phương pháp không nhất thiết yêu cầu ứng dụng nhận diện hình ảnh.
-
-Nhóm cần tìm hiểu mức độ thuận tiện, khả năng ghi nhớ từ và lý do người học lựa chọn hoặc không lựa chọn những phương pháp này.
-
-### 5.6. Định hướng nghiên cứu giải pháp hiện có
-
-Nhóm không mặc định rằng những giải pháp trên chưa hiệu quả.
-
-Thay vào đó, việc nghiên cứu sẽ tập trung trả lời:
-
-- Người dùng mục tiêu đang sử dụng những phương pháp nào?
-- Những phương pháp đó đã giải quyết tốt nhu cầu gì?
-- Người dùng gặp khó khăn ở bước nào trong quá trình tra cứu hoặc học từ?
-- Công nghệ nhận diện vật thể có tạo ra lợi ích thực tế so với cách tra cứu hiện tại không?
-- Người dùng có cần một ứng dụng riêng như Scanlinguo hay những công cụ hiện có đã đủ đáp ứng?
-
-Kết quả nghiên cứu sẽ được trình bày chi tiết hơn trong phần **Existing Solutions & Alternatives**.
+Tuy nhiên, những tính năng bổ sung này chưa được xác định là bắt buộc trong MVP.
 
 ---
 
-## 6. Hướng giải pháp đề xuất (Proposed Solution)
+## 5. Những hạn chế của nền tảng di động (Mobile Constraints)
 
-### 6.1. Ý tưởng sản phẩm
+Bên cạnh các lợi thế, việc phát triển Scanlinguo trên nền tảng di động cũng có những hạn chế cần xem xét.
 
-Scanlinguo được đề xuất là một ứng dụng di động hỗ trợ học từ vựng tiếng Anh thông qua việc nhận diện những vật thể xuất hiện trong môi trường thực tế.
+### 5.1. Độ chính xác khi nhận diện vật thể
 
-Thay vì yêu cầu người học phải nhập tên đồ vật, ứng dụng hướng đến việc sử dụng hình ảnh từ camera điện thoại làm đầu vào để xác định vật thể và cung cấp thông tin từ vựng tương ứng.
+Chất lượng kết quả nhận diện phụ thuộc vào công nghệ được sử dụng và hình ảnh đầu vào.
 
-Mục tiêu của giải pháp là giúp người dùng kết nối từ vựng tiếng Anh với những đồ vật mà họ trực tiếp nhìn thấy trong cuộc sống.
+Những yếu tố có thể ảnh hưởng gồm:
 
-### 6.2. Quy trình sử dụng dự kiến
+- Điều kiện ánh sáng.
+- Góc chụp.
+- Khoảng cách giữa camera và vật thể.
+- Nhiều vật thể cùng xuất hiện trong ảnh.
+- Mức độ đa dạng của dữ liệu nhận diện.
+- Khả năng nhận biết những vật thể có hình dạng tương tự nhau.
 
-Quy trình tương tác cơ bản được đề xuất như sau:
+Nếu kết quả nhận diện không chính xác, người dùng có thể học sai từ vựng.
 
-**Bước 1: Mở ứng dụng**
+Vì vậy, nhóm cần nghiên cứu giải pháp kỹ thuật phù hợp và thiết kế cách xử lý khi hệ thống không thể xác định chính xác vật thể.
 
-Người dùng mở Scanlinguo trên điện thoại khi muốn tìm hiểu tên tiếng Anh của một đồ vật.
+### 5.2. Kết nối Internet
 
-**Bước 2: Sử dụng camera**
+Nếu Scanlinguo sử dụng dịch vụ nhận diện hình ảnh trực tuyến, thiết bị cần kết nối Internet để gửi yêu cầu xử lý và nhận kết quả.
 
-Người dùng hướng camera về phía vật thể hoặc chụp ảnh vật thể cần tìm hiểu.
+Điều này có thể làm giảm tính thuận tiện khi người dùng có kết nối mạng yếu hoặc không ổn định.
 
-**Bước 3: Nhận diện vật thể**
+Nhóm cần đánh giá khả năng sử dụng các mô hình nhận diện trên thiết bị hoặc những phương án kỹ thuật khác dựa trên nguồn lực và thời gian thực hiện dự án.
 
-Hệ thống xử lý hình ảnh và đưa ra kết quả nhận diện đối với những vật thể nằm trong phạm vi hỗ trợ.
+Ứng dụng không được mặc định là có khả năng hoạt động ngoại tuyến khi chưa xác định được giải pháp triển khai.
 
-**Bước 4: Hiển thị từ vựng**
+### 5.3. Hiệu năng và tài nguyên thiết bị
 
-Ứng dụng hiển thị tên tiếng Anh của vật thể cùng nghĩa tiếng Việt tương ứng.
+Xử lý hình ảnh có thể tiêu tốn tài nguyên tính toán, bộ nhớ và pin của điện thoại.
 
-Ví dụ:
+Những thiết bị có cấu hình thấp có thể gặp khó khăn nếu ứng dụng yêu cầu xử lý hình ảnh phức tạp.
 
-- Vật thể: Bình nước
-- Từ tiếng Anh: Water bottle
-- Nghĩa tiếng Việt: Bình nước
+Do đó, nhóm cần giới hạn phạm vi chức năng và lựa chọn phương pháp nhận diện phù hợp với khả năng triển khai MVP.
 
-**Bước 5: Tìm hiểu từ vựng**
+### 5.4. Quyền riêng tư và quyền truy cập camera
 
-Người dùng xem kết quả và liên kết từ tiếng Anh với vật thể thực tế.
+Scanlinguo dự kiến sử dụng camera điện thoại, vì vậy ứng dụng cần xin quyền truy cập camera trước khi sử dụng.
 
-Những chức năng bổ sung như phát âm, lưu từ vựng hoặc ôn tập sẽ được xem xét dựa trên bằng chứng nghiên cứu và khả năng triển khai của nhóm.
+Nhóm cần lưu ý:
 
-### 6.3. Định hướng giá trị cốt lõi
+- Giải thích rõ mục đích sử dụng camera.
+- Chỉ truy cập camera khi cần thiết.
+- Hạn chế thu thập dữ liệu hình ảnh không phục vụ chức năng chính.
+- Xác định cách xử lý và lưu trữ hình ảnh nếu sử dụng dịch vụ bên ngoài.
+- Có phương án xử lý khi người dùng từ chối quyền camera.
 
-Giá trị mà Scanlinguo hướng đến là:
+Quyền riêng tư và sự minh bạch là những yếu tố cần được xem xét trong quá trình thiết kế.
 
-**Giúp người học khám phá và tìm hiểu từ vựng tiếng Anh từ những vật thể quen thuộc trong cuộc sống thông qua thao tác nhận diện bằng camera điện thoại.**
+### 5.5. Giới hạn giao diện màn hình
 
-Giải pháp tập trung vào ba định hướng:
+Màn hình điện thoại có diện tích hiển thị hạn chế so với máy tính.
 
-**Trực quan:** Kết nối từ vựng với vật thể mà người dùng đang quan sát.
+Vì vậy, giao diện Scanlinguo cần ưu tiên thông tin cốt lõi, chẳng hạn như hình ảnh hoặc kết quả nhận diện, từ tiếng Anh và nghĩa tiếng Việt.
 
-**Thuận tiện:** Giảm nhu cầu phải nhập hoặc biết trước tên gọi của đồ vật khi tra cứu.
-
-**Gắn với ngữ cảnh thực tế:** Khuyến khích việc tìm hiểu từ vựng dựa trên các vật thể xuất hiện trong sinh hoạt thường ngày.
-
-Các lợi ích này hiện là giá trị đề xuất, chưa được xác nhận về hiệu quả thực tế.
-
-### 6.4. Khả năng tạo sự khác biệt
-
-Scanlinguo không đặt mục tiêu thay thế toàn bộ các ứng dụng học tiếng Anh hoặc công cụ nhận diện hình ảnh hiện có.
-
-Sự khác biệt mà nhóm muốn kiểm chứng nằm ở việc kết hợp hai hoạt động:
-
-1. Nhận diện vật thể thực tế.
-2. Chuyển kết quả nhận diện thành thông tin phục vụ việc học từ vựng tiếng Anh.
-
-Tuy nhiên, việc kết hợp này chỉ có ý nghĩa khi tạo ra trải nghiệm hoặc giá trị mà người dùng thực sự cần và chưa được đáp ứng đầy đủ bởi những giải pháp hiện tại.
-
-Do đó, nhóm cần đánh giá các giải pháp cạnh tranh và nhu cầu người dùng trước khi xác định đây là lợi thế của sản phẩm.
+Việc hiển thị quá nhiều thông tin cùng lúc có thể khiến quy trình tra cứu trở nên phức tạp.
 
 ---
 
-## 7. Phạm vi định hướng ban đầu (Initial Product Scope)
+## 6. So sánh với các nền tảng khác (Platform Comparison)
 
-Để dự án có tính khả thi trong khuôn khổ môn học, nhóm dự kiến tập trung vào các vật thể phổ biến, dễ quan sát và thường xuất hiện trong môi trường học tập hoặc sinh hoạt.
+Nhóm xem xét ba phương án phát triển: ứng dụng di động, ứng dụng web và ứng dụng desktop.
 
-Các nhóm vật thể có thể được xem xét gồm:
+| Tiêu chí | Mobile Application | Web Application | Desktop Application |
+|---|---|---|---|
+| Sử dụng khi di chuyển | Phù hợp | Phù hợp nếu dùng trên trình duyệt mobile | Ít thuận tiện hơn |
+| Truy cập camera | Hỗ trợ | Có thể hỗ trợ | Phụ thuộc thiết bị |
+| Nhận diện đồ vật thực tế | Phù hợp với bối cảnh sử dụng | Có thể thực hiện | Có thể thực hiện nhưng ít linh hoạt |
+| Tra cứu nhanh trong sinh hoạt | Có tiềm năng thuận tiện | Có thể đáp ứng | Ít phù hợp hơn |
+| Cài đặt ứng dụng | Thường cần cài đặt | Có thể truy cập bằng trình duyệt | Thường cần cài đặt |
+| Phát triển đa nền tảng | Phụ thuộc công nghệ | Có lợi thế triển khai đa nền tảng | Phụ thuộc giải pháp |
+| Phù hợp với hướng sản phẩm | Được ưu tiên nghiên cứu | Là phương án thay thế khả thi | Không được ưu tiên |
 
-- Đồ dùng học tập.
-- Vật dụng trong phòng ở.
-- Thiết bị điện tử quen thuộc.
-- Một số đồ dùng gia đình.
-- Những vật thể thông dụng khác phù hợp với khả năng nhận diện.
+### 6.1. Ứng dụng Web (Web Application)
 
-Ở giai đoạn đầu, nhóm chưa đặt mục tiêu nhận diện mọi loại vật thể, nhận diện những đối tượng quá phức tạp hoặc xây dựng một hệ thống học tiếng Anh toàn diện.
+Một website cũng có thể hỗ trợ việc tải ảnh, truy cập camera và tra cứu từ vựng.
 
-Phạm vi nhận diện, số lượng nhóm vật thể, cách cung cấp kết quả từ vựng và các tính năng bổ sung sẽ được quyết định sau khi nghiên cứu nhu cầu và đánh giá nguồn lực kỹ thuật.
+Ưu điểm của giải pháp web là người dùng có thể truy cập bằng trình duyệt mà không nhất thiết phải cài đặt ứng dụng.
 
----
+Tuy nhiên, nhóm ưu tiên nghiên cứu ứng dụng di động vì sản phẩm hướng đến việc sử dụng camera trong những tình huống di chuyển và sinh hoạt thường ngày.
 
-## 8. Những giả định cần kiểm chứng (Initial Assumptions)
+Nếu nghiên cứu cho thấy người dùng không có nhu cầu sử dụng ứng dụng thường xuyên hoặc không muốn cài đặt thêm ứng dụng, phiên bản web có thể là phương án phù hợp hơn.
 
-Định hướng phát triển Scanlinguo dựa trên một số giả định ban đầu:
+### 6.2. Ứng dụng Desktop (Desktop Application)
 
-**A1 – Sự tồn tại của vấn đề**
+Ứng dụng desktop phù hợp với những hoạt động học tập tại bàn có thời gian sử dụng dài hoặc cần không gian hiển thị lớn.
 
-Sinh viên và người trẻ thực sự gặp khó khăn khi muốn biết hoặc nhớ lại tên tiếng Anh của những đồ vật trong đời sống.
+Tuy nhiên, Scanlinguo hướng đến việc nhận diện vật thể tại nơi người dùng trực tiếp bắt gặp chúng.
 
-**A2 – Mức độ thường xuyên và tầm quan trọng**
+Vì vậy, việc phải sử dụng máy tính để bàn hoặc laptop có thể làm giảm tính thuận tiện trong một số bối cảnh sử dụng.
 
-Vấn đề xuất hiện đủ thường xuyên hoặc đủ đáng quan tâm để người học có nhu cầu tìm kiếm giải pháp.
+### 6.3. Lựa chọn nền tảng
 
-**A3 – Hạn chế của phương pháp hiện tại**
+Dựa trên bối cảnh sử dụng dự kiến, nhóm ưu tiên phát triển Scanlinguo dưới dạng ứng dụng mobile.
 
-Một bộ phận người dùng chưa được đáp ứng đầy đủ nhu cầu tra cứu và học từ vựng từ vật thể thực tế bằng các công cụ hiện có.
+Lý do chính không phải vì mobile là yêu cầu của môn học, mà vì nhóm nhận thấy sự phù hợp tiềm năng giữa:
 
-**A4 – Sự phù hợp của quy trình nhận diện**
+- Nhiệm vụ nhận diện vật thể.
+- Camera điện thoại.
+- Khả năng sử dụng khi di chuyển.
+- Nhu cầu tra cứu ngay tại thời điểm bắt gặp vật thể.
+- Những phiên tương tác học từ vựng ngắn.
 
-Người dùng cảm thấy việc sử dụng camera để nhận diện đồ vật phù hợp và thuận tiện hơn trong một số tình huống so với việc nhập từ hoặc tìm kiếm thủ công.
-
-**A5 – Giá trị học tập**
-
-Việc liên kết từ vựng với vật thể thực tế có thể mang lại giá trị học tập có ý nghĩa đối với người dùng mục tiêu.
-
-**A6 – Tính khả thi kỹ thuật**
-
-Nhóm có thể lựa chọn và tích hợp một giải pháp nhận diện vật thể có độ chính xác phù hợp với phạm vi MVP trong thời gian thực hiện môn học.
-
-Những giả định này cần được đánh giá và ưu tiên nghiên cứu theo mức độ ảnh hưởng đến quyết định sản phẩm.
-
-Chi tiết sẽ được trình bày trong phần **Critical Assumptions** và **Evidence Plan**.
+Tuy nhiên, lựa chọn này vẫn cần được kiểm chứng thông qua nghiên cứu hành vi người dùng.
 
 ---
 
-## 9. Kết quả mong đợi (Expected Outcomes)
+## 7. Những giả định cần tiếp tục nghiên cứu (Assumptions to Validate)
 
-Thông qua dự án Scanlinguo, nhóm hướng đến việc:
+Để xác định mobile có thực sự là nền tảng phù hợp nhất hay không, nhóm cần kiểm chứng một số giả định.
 
-1. Xác định rõ khó khăn thực tế của người học khi tra cứu và ghi nhớ từ vựng liên quan đến đồ vật.
-2. Hiểu cách sinh viên và người trẻ đang giải quyết nhu cầu học từ vựng trong đời sống.
-3. Đánh giá sự phù hợp của công nghệ nhận diện vật thể đối với nhu cầu học tập.
-4. Xác định những điểm đã được các ứng dụng hiện tại đáp ứng và những cơ hội cải thiện còn tồn tại.
-5. Đề xuất phạm vi MVP nhỏ gọn, tập trung vào giá trị cốt lõi và có khả năng triển khai trong thời gian môn học.
-6. Xây dựng nền tảng cho quá trình thiết kế, phát triển, kiểm thử và đánh giá sản phẩm ở các giai đoạn tiếp theo.
+### Giả định 1: Nhu cầu tra cứu từ vựng thực tế
 
-Thành công của Assignment 1 không được đánh giá dựa trên việc nhóm chứng minh ý tưởng Scanlinguo chắc chắn đúng, mà dựa trên khả năng sử dụng bằng chứng để xác định hướng phát triển hợp lý.
+Sinh viên và người trẻ có nhu cầu tra cứu tên tiếng Anh của đồ vật ngay khi bắt gặp chúng trong đời sống.
+
+Nhóm cần tìm hiểu tần suất xuất hiện của nhu cầu và những hành vi tra cứu thực tế.
+
+### Giả định 2: Sự thuận tiện của camera
+
+Sử dụng camera để nhận diện vật thể giúp người dùng thực hiện việc tra cứu thuận tiện hơn trong một số tình huống so với nhập văn bản.
+
+Nhóm cần tìm hiểu người dùng có thực sự muốn sử dụng camera trong những tình huống này hay không.
+
+### Giả định 3: Khả năng chấp nhận ứng dụng
+
+Người dùng sẵn sàng sử dụng một ứng dụng di động riêng để thực hiện hoạt động này thay vì chỉ sử dụng những công cụ hiện có.
+
+Nhóm cần nghiên cứu những yếu tố ảnh hưởng đến việc lựa chọn và sử dụng ứng dụng.
+
+### Giả định 4: Tính khả thi kỹ thuật
+
+Công nghệ nhận diện vật thể có thể đạt độ chính xác và tốc độ đủ phù hợp để hỗ trợ việc học từ vựng trong phạm vi MVP.
+
+Nhóm cần đánh giá những công nghệ phù hợp với nguồn lực, kỹ năng và thời gian thực hiện dự án.
+
+Những giả định trên sẽ được xem xét thông qua phỏng vấn, nghiên cứu phương án hiện tại, quan sát nhiệm vụ hoặc thử nghiệm đơn giản.
 
 ---
 
-## 10. Trạng thái hiện tại và định hướng tiếp theo (Current Status and Next Steps)
+## 8. Kết luận (Conclusion)
 
-**Trạng thái hiện tại:** Định hướng sản phẩm ban đầu – Chưa được xác thực đầy đủ.
+Nhóm đề xuất lựa chọn nền tảng di động cho Scanlinguo vì nhiệm vụ chính của sản phẩm có mối liên hệ trực tiếp với việc quan sát và nhận diện những vật thể trong môi trường thực tế.
 
-Nhóm đã xác định được vấn đề muốn nghiên cứu, nhóm người dùng dự kiến và ý tưởng giải pháp ban đầu.
+Các đặc điểm của điện thoại thông minh như tính di động, camera tích hợp, khả năng sử dụng cá nhân và tương tác nhanh có thể tạo điều kiện thuận lợi cho quy trình học từ vựng mà nhóm đề xuất.
 
-Tuy nhiên, nhóm chưa đưa ra kết luận cuối cùng về mức độ phổ biến của vấn đề, tính cần thiết của ứng dụng và giá trị thực tế của quy trình học từ vựng thông qua nhận diện vật thể.
+So với ứng dụng desktop, mobile phù hợp hơn với những bối cảnh người dùng di chuyển hoặc muốn tra cứu ngay tại nơi bắt gặp đồ vật.
 
-Trong giai đoạn tiếp theo, nhóm sẽ:
+So với website, ứng dụng mobile có thể mang lại trải nghiệm tập trung và thuận tiện cho việc sử dụng camera thường xuyên, nhưng không có nghĩa là web không thể thực hiện chức năng tương tự.
 
-- Xác định những giả định có rủi ro cao nhất.
-- Xây dựng kế hoạch thu thập bằng chứng.
-- Nghiên cứu người dùng mục tiêu.
-- Phân tích các giải pháp hiện có.
-- Đánh giá những phát hiện ủng hộ hoặc phản bác giả định.
-- Điều chỉnh định hướng sản phẩm nếu cần thiết.
-- Xác định MVP dựa trên bằng chứng và tính khả thi kỹ thuật.
+Nhóm cũng nhận thức được những hạn chế liên quan đến độ chính xác nhận diện, kết nối Internet, hiệu năng thiết bị và quyền riêng tư.
 
-**Kết luận:**
+Vì vậy, **mobile được lựa chọn là nền tảng phát triển ưu tiên ở giai đoạn hiện tại**, đồng thời nhóm sẽ tiếp tục thu thập bằng chứng để đánh giá mức độ phù hợp với nhu cầu thực tế của người dùng.
 
-Scanlinguo được định hướng trở thành một ứng dụng hỗ trợ học từ vựng tiếng Anh thông qua nhận diện vật thể trong đời sống thực tế, tập trung ban đầu vào sinh viên và người trẻ có nhu cầu mở rộng vốn từ vựng.
-
-Dự án hướng đến việc biến những đồ vật quen thuộc thành cơ hội tìm hiểu từ mới, đồng thời giảm các thao tác tra cứu khi người học chưa biết tên tiếng Anh của vật thể.
-
-Việc lựa chọn tính năng và xác định phạm vi phát triển sẽ tiếp tục dựa trên kết quả nghiên cứu, thay vì chỉ dựa vào giả định hoặc sở thích của nhóm.
+Việc xác định các tính năng cuối cùng sẽ được thực hiện sau khi hoàn thành nghiên cứu người dùng, đánh giá những giả định quan trọng và xác định phạm vi MVP.
