@@ -15,11 +15,11 @@
 
 ## 1. Project Overview
 
-Scanlinguo là ứng dụng di động hỗ trợ học từ vựng tiếng Anh thông qua nhận diện vật thể bằng camera điện thoại.
+Scanlinguo là ứng dụng mobile giúp người dùng chụp các vật thể trong môi trường thực tế, gán từ vựng tiếng Anh cho vật thể và tự động tạo flashcard từ hình ảnh đã chụp
 
 **Target Users:** Sinh viên và người trẻ đang học tiếng Anh.
 
-**Core Workflow:** Mở ứng dụng → Chụp vật thể → Nhận diện → Hiển thị tên tiếng Anh và nghĩa tiếng Việt.
+**Core Workflow:** Mở ứng dụng → Chụp ảnh vật thể → Nhận diện vật thể → Hiển thị từ vựng tiếng Anh và nghĩa tiếng Việt → Tự động tạo flashcard từ hình ảnh đã chụp → Lưu flashcard → Ôn tập từ vựng.
 
 ## 2. Research Summary
 
@@ -54,9 +54,8 @@ Các chức năng cốt lõi:
 - Chụp ảnh bằng camera.
 - Nhận diện một số vật thể được hỗ trợ.
 - Hiển thị tên tiếng Anh và nghĩa tiếng Việt.
+- Tạo flashcard và ôn tập thông qua flashcard.
 - Xử lý lỗi nhận diện.
-
-Chức năng lưu và xem lại từ vựng sẽ được xem xét theo phạm vi MVP chính thức.
 
 ## 5. GitHub Links
 
