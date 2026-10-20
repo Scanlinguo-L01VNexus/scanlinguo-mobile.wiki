@@ -30,23 +30,21 @@ Một số kết quả:
 - 7/12 người sẵn sàng hoặc rất sẵn sàng sử dụng camera.
 - 6/12 người có nhu cầu hoặc rất có nhu cầu lưu từ vựng.
 
-Đây là kết quả nghiên cứu ban đầu, chưa phải bằng chứng xác nhận sản phẩm thành công.
-
 ## 3. Assignment 1 Documentation
 
-1. [[1. Project Direction|Project Direction]]
-2. [[2. Mobile Product Rationale|Mobile Product Rationale]]
-3. [[3. Critical Assumptions|Critical Assumptions]]
-4. [[4. Evidence Plan|Evidence Plan]]
-5. [[5. User and Market Research|User and Market Research]]
-6. [[6. Existing Solutions & Alternatives|Existing Solutions & Alternatives]]
-7. [[7. Evidence Evaluation & Product Decisions|Evidence Evaluation & Product Decisions]]
-8. [[8. Business Canvas|Business Canvas]]
-9. [[9. Impact–Effort Matrix|Impact–Effort Matrix]]
-10. [[10. MVP Scope|MVP Scope]]
-11. [[11. User Stories|User Stories]]
-12. [[12. Critical User Flows|Critical User Flows]]
-13. [[13. Project Plan|Project Plan]]
+1. [[Project Direction|1. Project Direction]]
+2. [[Mobile Product Rationale|2. Mobile Product Rationale]]
+3. [[Critical Assumptions|3. Critical Assumptions]]
+4. [[Evidence Plan|4. Evidence Plan]]
+5. [[User and Market Research|5. User and Market Research]]
+6. [[Existing Solutions & Alternatives|6. Existing Solutions & Alternatives]]
+7. [[Evidence Evaluation & Product Decisions|7. Evidence Evaluation & Product Decisions]]
+8. [[Business Canvas|8. Business Canvas]]
+9. [[Impact–Effort Matrix|9. Impact–Effort Matrix]]
+10. [[MVP Scope|10. MVP Scope]]
+11. [[User Stories|11. User Stories]]
+12. [[Critical User Flows|12. Critical User Flows]]
+13. [[Project Plan|13. Project Plan]]
 
 ## 4. Proposed MVP
 
